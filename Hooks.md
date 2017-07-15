@@ -29,7 +29,7 @@ For exsample:
 
    `static public function myhook($hook_data) {`
 
-     `// your code`
+     ` // your code`
 
    `}`
 
