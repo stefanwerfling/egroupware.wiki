@@ -27,11 +27,9 @@ For exsample:
 
 `class yourapp_hooks {
 
-static public function myhook($hook_data) {
-
-// your code
-
-}
+   static public function myhook($hook_data) {
+     // your code
+   }
 
 }
 `
