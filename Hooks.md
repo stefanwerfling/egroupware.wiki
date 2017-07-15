@@ -19,7 +19,13 @@ When set on the first parameter a array, then set as key "location" a hookname.
 
 `// or`
 
-`$hreturns = Api\Hooks::process(array('location' => 'name_of_hook', 'key2' => 'more data'));`
+`$hreturns = Api\Hooks::process(array(`
+
+`'location' => 'name_of_hook', `
+
+`'key2' => 'more data'`
+
+`));`
 
 
 ## Register your own Hook
