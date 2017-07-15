@@ -63,4 +63,4 @@ For exsample:
 
 ## eTemplate Hook
 
-![](https://github.com/stefanwerfling/egroupware_docufiles/etemplatehooks.png)
+![](https://github.com/stefanwerfling/egroupware_docufiles/raw/master/etemplatehooks.png)
