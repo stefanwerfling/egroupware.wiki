@@ -16,3 +16,6 @@ Call a Hook in your Code. "Hooks" provide a method "process" over the first para
 
 $hreturns = Api\Hooks::process('name_of_hook');`
 
+## Register your own Hook
+
+## eTemplate Hook
