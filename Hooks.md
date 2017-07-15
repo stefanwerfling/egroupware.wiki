@@ -47,6 +47,8 @@ For exsample:
 
      ` // your code`
 
+     ` return array(); // return data`
+
    `}`
 
 `}`
