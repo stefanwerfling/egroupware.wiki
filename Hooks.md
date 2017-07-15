@@ -17,5 +17,10 @@ Call a Hook in your Code. "Hooks" provide a method "process" over the first para
 $hreturns = Api\Hooks::process('name_of_hook');`
 
 ## Register your own Hook
+Add a line in yourapp/setup/setup.php with:
+
+`$setup_info['yourapp']['hooks']['myhook'] = 'yourapp_hooks::myhook';`
+
+Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write your class with a static function "myhook".
 
 ## eTemplate Hook
