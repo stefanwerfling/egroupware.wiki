@@ -2,7 +2,7 @@
 Short Docu for Hooks.
 
 ## Overview
-* Call Hook
+* [[Call Hook|Hooks-Call Hook]]
 * Register your own Hook
 * eTemplate Hook
 
