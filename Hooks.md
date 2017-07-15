@@ -8,7 +8,9 @@ Short Docu for Hooks.
 
 
 ## Call Hook
-Call a Hook in your Code. "Hooks" provide a method "process" and call all hooks by location. Over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
+Call a Hook in your Code. 
+
+"Hooks" provide a method "process" and call all hooks by location. Over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
 When set on the first parameter a array, then set as key "location" a hookname.
 
 `<?php`
