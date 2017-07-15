@@ -10,7 +10,7 @@ Short Docu for Hooks.
 ## Call Hook
 Call a Hook in your Code. 
 
-"Hooks" provide a method "process" and call all hooks by location. Over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
+"Hooks" provide a method **"process"** and call all hooks by location. Over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
 When set on the first parameter a array, then set as key "location" a hookname.
 
 `<?php`
@@ -29,6 +29,10 @@ When set on the first parameter a array, then set as key "location" a hookname.
 
 `));`
 
+
+Use **"single"** method an call only one hook by app:
+
+`$hreturn = Api\Hooks::single('name_of_hook', 'myapp');`
 
 ## Register your own Hook
 Any app/code can call your hook, transfer data and return data with **"Call Hook"** (see up).
