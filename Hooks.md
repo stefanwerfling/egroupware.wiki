@@ -1,4 +1,6 @@
 # EGroupware Hooks
+Short Docu for Hooks.
+
 ## Overview
 * Call Hook
 * Register your own Hook
