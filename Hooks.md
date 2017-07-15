@@ -31,6 +31,8 @@ When set on the first parameter a array, then set as key "location" a hookname.
 
 
 ## Register your own Hook
+Any app can call your hook, transfer data and return data.
+
 Add a line in yourapp/setup/setup.php with:
 
 `$setup_info['yourapp']['hooks']['myhook'] = 'yourapp_hooks::myhook';`
