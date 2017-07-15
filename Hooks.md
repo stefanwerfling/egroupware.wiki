@@ -25,13 +25,13 @@ Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write y
 
 For exsample:
 
-`class yourapp_hooks {
+`class yourapp_hooks {`
 
-   static public function myhook($hook_data) {
-     // your code
-   }
+   `static public function myhook($hook_data) {`
+     `// your code`
+   `}`
 
-}
-`
+`}`
+
 
 ## eTemplate Hook
