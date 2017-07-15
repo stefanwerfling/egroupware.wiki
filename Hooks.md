@@ -30,9 +30,12 @@ When set on the first parameter a array, then set as key "location" a hookname.
 `));`
 
 
+
 Use **"single"** method an call only one hook by app:
 
 `$hreturn = Api\Hooks::single('name_of_hook', 'myapp');`
+
+
 
 ## Register your own Hook
 Any app/code can call your hook, transfer data and return data with **"Call Hook"** (see up).
