@@ -31,7 +31,7 @@ When set on the first parameter a array, then set as key "location" a hookname.
 
 
 ## Register your own Hook
-Any app can call your hook, transfer data and return data.
+Any app/code can call your hook, transfer data and return data with **"Call Hook"** (see up).
 
 Add a line in yourapp/setup/setup.php with:
 
