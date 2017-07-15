@@ -23,4 +23,17 @@ Add a line in yourapp/setup/setup.php with:
 
 Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write your class with a static function "myhook".
 
+For exsample:
+
+`class yourapp_hooks {
+
+static public function myhook($hook_data) {
+
+// your code
+
+}
+
+}
+`
+
 ## eTemplate Hook
