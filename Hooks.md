@@ -10,7 +10,7 @@ Short Docu for Hooks.
 ## Call Hook
 Call a Hook in your Code. "Hooks" provide a method "process" over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
 
-`<?php
+`<?php`
 
 // ...
 
