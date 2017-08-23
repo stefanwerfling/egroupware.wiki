@@ -5,7 +5,7 @@ Add a line in yourapp/setup/setup.php with:
 
 ```php
 $setup_info['yourapp']['hooks']['myhook'] = 'yourapp_hooks::myhook';
-´´´
+```
 
 Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write your class with a static function "myhook".
 
