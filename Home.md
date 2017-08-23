@@ -1,3 +1,4 @@
+[[images/egroupware.png|EGroupware]]
 Welcome to the egroupware wiki!
 
 # Developers
