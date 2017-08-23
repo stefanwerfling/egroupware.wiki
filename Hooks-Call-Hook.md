@@ -4,7 +4,7 @@ Call a Hook in your Code.
 "Hooks" provide a method **"process"** and call all hooks by location. Over the first parameter set a string with name of a hook. Retrun value is a array with key appname and value array data.
 When set on the first parameter a array, then set as key "location" a hookname.
 
-<pre>
+```php
 <?php
   //...
  
@@ -17,7 +17,7 @@ When set on the first parameter a array, then set as key "location" a hookname.
      'key2' => 'more data'
      ));
 
-</pre>
+```
 
 Use **"single"** method and call only one hook by app:
 
