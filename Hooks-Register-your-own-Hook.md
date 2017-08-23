@@ -11,15 +11,14 @@ Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write y
 
 For exsample:
 
-`class yourapp_hooks {`
+```php
+class yourapp_hooks {
 
-   `static public function myhook($hook_data) {`
+   static public function myhook($hook_data) {
 
-     ` // your code`
+     // your code
+     return array(); // return data
 
-     ` return array(); // return data`
-
-   `}`
-
-`}`
-
+   }
+}
+```
