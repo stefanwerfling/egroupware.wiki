@@ -21,6 +21,8 @@ When set on the first parameter a array, then set as key "location" a hookname.
 
 Use **"single"** method and call only one hook by app:
 
-`$hreturn = Api\Hooks::single('name_of_hook', 'myapp');`
+```php
+$hreturn = Api\Hooks::single('name_of_hook', 'myapp');
+```
 
 
