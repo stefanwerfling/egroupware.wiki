@@ -1,3 +1,4 @@
+* [[Home|Home]]
 * [[Hooks|Hooks]]
     * [[Call Hook|Hooks-Call Hook]]
     * [[Register your own Hook|Hooks-Register your own Hook]]
