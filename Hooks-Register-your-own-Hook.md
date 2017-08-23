@@ -3,7 +3,9 @@ Any app/code can call your hook, transfer data and return data with **"Call Hook
 
 Add a line in yourapp/setup/setup.php with:
 
-`$setup_info['yourapp']['hooks']['myhook'] = 'yourapp_hooks::myhook';`
+```php
+$setup_info['yourapp']['hooks']['myhook'] = 'yourapp_hooks::myhook';
+´´´
 
 Next create a file yourapp/inc/class.yourapp_hooks.inc.php: In this file write your class with a static function "myhook".
 
