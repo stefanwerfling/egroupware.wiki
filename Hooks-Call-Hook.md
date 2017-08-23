@@ -5,27 +5,19 @@ Call a Hook in your Code.
 When set on the first parameter a array, then set as key "location" a hookname.
 
 <pre>
-Test
-test
+<?php
+  //...
+ 
+  $hreturns = Api\Hooks::process('name_of_hook');
+
+  // or
+
+  $hreturns = Api\Hooks::process(array(
+     'location' => 'name_of_hook', 
+     'key2' => 'more data'
+     ));
+
 </pre>
-
-`<?php`
-
-`// ...`
-
-`$hreturns = Api\Hooks::process('name_of_hook');`
-
-`// or`
-
-`$hreturns = Api\Hooks::process(array(`
-
-`'location' => 'name_of_hook', `
-
-`'key2' => 'more data'`
-
-`));`
-
-
 
 Use **"single"** method and call only one hook by app:
 
