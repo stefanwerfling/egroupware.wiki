@@ -16,9 +16,8 @@ class yourapp_hooks {
 
    static public function myhook($hook_data) {
 
-     // your code
-     return array(); // return data
-
+      // your code
+      return array(); // return data
    }
 }
 ```
